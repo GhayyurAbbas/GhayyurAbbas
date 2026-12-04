@@ -7,7 +7,6 @@
 - 🏛️ **Government platforms:** correspondence and committee-meeting systems for UAE government entities, with end-to-end **UAE PASS** digital signing and **DocuSign**
 - 🤖 **AI:** built **MediaHub**, a six-service media platform with Gemini analysis, YOLOv8 object detection, Whisper transcription and a LangGraph RAG chatbot
 - 🏥 **Healthcare, HR, fintech and Web3** products for clients in the UAE, USA and Pakistan
-- 🌱 **Co-founder & CTO, Meridian Carbon Exchange**, a platform for tokenised carbon credits
 
 Most of my professional work lives in private company repositories. **Code samples and walkthroughs are available on request.**
 
